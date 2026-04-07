@@ -35,7 +35,7 @@ form button {
   border-radius: 5px;
 }
 
-/* TODO ITEM */
+
 .todo {
   display: flex;
   align-items: center;
@@ -45,21 +45,21 @@ form button {
   margin-top: 10px;
 }
 
-/* checkbox */
+
 .checkbox {
   width: 18px;
   height: 18px;
   margin-right: 10px;
 }
 
-/* text */
+
 .text {
   flex: 1;
   word-break: break-word;
   color: #111827;
 }
 
-/* buttons */
+
 .actions {
   display: flex;
   gap: 8px;
